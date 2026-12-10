@@ -1,0 +1,24 @@
+{
+  "block_seconds": 300,
+  "seed": 42,
+  "target_ratios": {
+    "train": 0.7,
+    "validation": 0.1,
+    "test": 0.2
+  },
+  "actual_eligible_ratios": {
+    "train": 0.6872699286815842,
+    "test": 0.2125209021454612,
+    "validation": 0.10020916917295454
+  },
+  "total_rows": 685671,
+  "eligible_rows": 676964,
+  "quarantine_rows": 8707,
+  "missing_classes": {
+    "train": [],
+    "validation": [],
+    "test": []
+  },
+  "split_type": "global UTC time block group holdout; not chronological",
+  "event_independence_verified": false
+}

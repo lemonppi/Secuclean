@@ -1,0 +1,13 @@
+method,scope,split_a,split_b,overlap_seconds,rows_a,rows_b,overlapping_rows_a,overlapping_rows_b,overlap_fraction_a,overlap_fraction_b
+random_split,device,train,test,202876.0,473874,135394,443230,135065,0.9353330210140248,0.9975700548030193
+random_split,device,train,validation,150720.0,473874,67696,363125,67523,0.7662901952839785,0.9974444575750414
+random_split,device,validation,test,134803.0,67696,135394,63311,103798,0.9352251240841408,0.7666366308699056
+random_split,global,train,test,60826.698,473874,135394,467708,135224,0.9869881023225583,0.9987444052173656
+random_split,global,train,validation,48914.049,473874,67696,449720,67601,0.9490286447452276,0.9985966674545025
+random_split,global,validation,test,45855.809,67696,135394,66787,128577,0.9865723233278185,0.9496506492163611
+split,device,train,test,0.0,465257,143869,0,0,0.0,0.0
+split,device,train,validation,0.0,465257,67838,0,0,0.0,0.0
+split,device,validation,test,0.0,67838,143869,0,0,0.0,0.0
+split,global,train,test,0.0,465257,143869,0,0,0.0,0.0
+split,global,train,validation,0.0,465257,67838,0,0,0.0,0.0
+split,global,validation,test,0.0,67838,143869,0,0,0.0,0.0

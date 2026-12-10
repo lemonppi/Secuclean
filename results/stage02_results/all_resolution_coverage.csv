@@ -1,0 +1,3 @@
+category,summed_seconds,covered_seconds,redundant_time_pct
+attack,1096549.0,90391.0,91.75677511903253
+benign,1367924.0,136800.0,89.99944441357853

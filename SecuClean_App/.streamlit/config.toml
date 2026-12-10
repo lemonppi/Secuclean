@@ -1,0 +1,11 @@
+[server]
+address = "127.0.0.1"
+maxUploadSize = 1024
+[theme]
+base = "dark"
+primaryColor = "#2DD4BF"
+backgroundColor = "#0D1726"
+secondaryBackgroundColor = "#182638"
+textColor = "#E7EFF8"
+[client]
+toolbarMode = "minimal"
